@@ -1,0 +1,138 @@
+#userLoginPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f2f5;
+    padding: 24px;
+}
+
+.ant-col-md-12 { /* 匹配右侧Col组件 */
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-left: 5%;
+}
+
+/* 标题样式 */
+#userLoginPage .ant-pro-form-login-title {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #1f1f1f;
+}
+
+/* 副标题样式 */
+#userLoginPage .ant-pro-form-login-subtitle {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 32px;
+}
+
+/* 输入框样式 */
+#userLoginPage .ant-input-affix-wrapper-lg {
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+/* 登录按钮样式 */
+#userLoginPage .ant-btn-lg {
+    width: 100%;
+    height: 48px;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #1677ff;
+    transition: all 0.2s;
+}
+
+/* 注册链接样式 */
+#userLoginPage .ant-pro-form-login-other {
+    margin-top: 24px;
+    text-align: right;
+}
+
+#userLoginPage a {
+    color: #1677ff;
+    margin-left: 8px;
+}
+
+/* 响应式处理 */
+@media (max-width: 576px) {
+    #userLoginPage {
+        padding: 12px;
+    }
+}
+
+/* 输入框hover效果 */
+#userLoginPage .ant-input-affix-wrapper:hover {
+    border-color: #1677ff !important;
+}
+
+/* 输入框聚焦效果 */
+#userLoginPage .ant-input-affix-wrapper-focused {
+    box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+}
+
+
+/*  权益卡片样式 */
+.benefit-card {
+    padding: 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 16px;
+}
+
+.benefit-card.premium {
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+}
+
+.benefit-card.analysis {
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+}
+
+.benefit-card.interview {
+    background: linear-gradient(135deg, #96fbc4 0%, #f9f586 100%);
+}
+
+.benefit-icon {
+    font-size: 32px;
+    margin-bottom: 16px;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* 营销页脚样式 */
+.marketing-footer {
+    background: linear-gradient(145deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    padding: 100px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.marketing-footer .anticon {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+/* 响应式优化 */
+@media (max-width: 992px) {
+    .ant-col-md-12 {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+}
+
+/* 布局样式 */
+.login-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.marketing-footer {
+    margin-bottom: 40px;
+}

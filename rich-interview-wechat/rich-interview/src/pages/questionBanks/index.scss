@@ -1,0 +1,164 @@
+$primary-color: #6190e8;
+$secondary-color: #ff7e79;
+$text-color: #333;
+$light-gray: #f8f8f8;
+$border-color: #e6e6e6;
+$shadow-color: rgba(0, 0, 0, 0.05);
+
+.banks-container {
+  height: 100vh;
+  background: #f5f5f5;
+
+
+  .banks-page {
+    height: 100%;
+    padding: 20px;
+
+    .at-card {
+      margin-top: 40rpx;
+      border-radius: 24rpx;
+      overflow: visible;
+
+      &__header {
+        min-height: 88rpx;
+        padding: 20rpx 32rpx;
+        border-bottom: 2rpx solid rgba($primary-color, 0.1);
+
+        &-title {
+          font-size: 36rpx !important;
+          font-weight: 600;
+          color: $text-color;
+        }
+
+        &-extra {
+          font-size: 28rpx;
+          color: rgba($text-color, 0.8);
+        }
+      }
+    }
+  }
+
+  .bank-info {
+    position: relative;
+    padding: 28px;
+    background: linear-gradient(145deg, #e0e5ff, #ffffff);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+
+    .bank-cover {
+      width: 100%;
+      height: 0;
+      padding-top: 56.25%;
+      position: relative;
+      border-radius: 12rpx;
+      margin-bottom: 20rpx;
+      overflow: hidden;
+      background: #f5f7fa;
+
+      image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .at-list__item {
+      padding: 32rpx !important;
+
+      &-thumb {
+        width: 80rpx !important;
+        height: 80rpx !important;
+        border-radius: 16rpx;
+        margin-right: 24rpx;
+        box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.1);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 2rpx solid rgba(255, 255, 255, 0.1);
+        background-color: #f8fafc;
+        object-fit: cover;
+
+        &:hover {
+          transform: scale(1.05);
+          box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.15);
+          border-color: rgba(59, 130, 246, 0.3);
+        }
+      }
+    }
+
+    &:active {
+      transform: translateY(2px);
+    }
+
+    .description {
+      color: #2d3748;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .meta {
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      color: #718096;
+
+      text {
+        display: flex;
+        align-items: center;
+
+        .at-icon {
+          color: #98d0ff;
+          margin-right: 8px;
+        }
+      }
+    }
+  }
+
+  .loading-text,
+  .empty-text {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+  }
+}
+
+.meta-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+
+  .stats {
+    display: flex;
+    align-items: center;
+    color: #666;
+
+    .at-icon {
+      margin-right: 4px;
+    }
+
+    .heart-icon {
+      margin-left: 12px;
+    }
+
+    .stat {
+      font-size: 22px;
+    }
+  }
+
+  .update-time {
+    color: #999;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+
+    .at-icon {
+      margin-right: 4px;
+    }
+  }
+}

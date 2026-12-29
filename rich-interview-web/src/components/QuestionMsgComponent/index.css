@@ -1,0 +1,710 @@
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+/* 动态渐变背景 */
+.question-card {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.star-button:hover {
+    color: #f5f7fa !important;
+    border-color: #56ff99 !important;
+}
+
+.star-button {
+    width: 200px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 24px !important;
+    background: linear-gradient(135deg, #eec9a3 0%, #ef629f 100%) !important;
+    border: none !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+}
+.question-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+            #4a90e2 0deg,
+            #63b3ff 90deg,
+            #8b6cf0 180deg,
+            #ff6b6b 270deg,
+            #4a90e2 360deg
+    );
+    animation: rotate 4s linear infinite;
+    opacity: 0.18;
+}
+
+/* 添加动画定义 */
+@keyframes rotate {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.question-card-ai {
+    background: #f8f9fa;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+/* 新增动态渐变背景 */
+.question-card-ai {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.question-card-ai::before {
+    content: '';
+    position: absolute;
+    top: -500%;    /* 从-100%调整为-500% */
+    left: -500%;   /* 从-100%调整为-500% */
+    width: 2000%;  /* 从400%调整为2000% */
+    height: 2000%; /* 从300%调整为2000% */
+    background: conic-gradient(
+            #4a90e2 0deg,
+            #63b3ff 90deg,
+            #8b6cf0 180deg,
+            #ff6b6b 270deg,
+            #4a90e2 360deg
+    );
+    animation: rotate 8s linear infinite;
+    opacity: 0.18;
+}
+
+.question-card {
+    background: #f8f9fa;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.question-header-card {
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border: 2px solid #dee2e6 !important;
+}
+
+.custom-collapse .ant-collapse-item {
+    border-radius: 8px !important;
+    margin-top: 16px;
+}
+
+.custom-collapse .ant-collapse-header {
+    background: #f5f7fa;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+}
+
+.custom-collapse .ant-collapse-content-box {
+    padding: 16px !important;
+}
+
+.collapse-arrow {
+    color: #4a90e2;
+    font-size: 14px;
+}
+
+/* 参考答案卡片图标 */
+.ask-ai-card .card-title02::before {
+    content: '✅';
+    filter: drop-shadow(0 2px 4px rgba(67, 181, 115, 0.4));
+    animation: iconFloat 1.2s ease-in-out infinite;
+}
+
+.question-title {
+    color: #2c3e50 !important;
+    font-size: 28px !important;
+    margin-bottom: 16px !important;
+}
+
+.meta-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.meta-item {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.meta-label {
+    color: #6c757d;
+    font-weight: 500;
+    position: relative;
+    padding-left: 24px;
+}
+
+.meta-label::before {
+    content: '●';
+    position: absolute;
+    left: 0;
+    color: #4a90e2;
+    font-size: 1.2em;
+    animation: blink 1.2s infinite;
+}
+
+.meta-value {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.content-card, .answer-card {
+    border: 2px solid #e9ecef !important;
+    margin-bottom: 24px;
+    border-radius: 8px !important;
+}
+
+.card-title {
+    font-size: 20px;
+    color: #2c3e50 !important;
+    font-weight: 600;
+}
+
+.hint-text {
+    font-size: 15px;
+    color: #4a90e2;
+    font-weight: 400;
+}
+
+
+.ask-ai-card {
+    border: none !important;
+    margin-bottom: 24px;
+    border-radius: 16px !important;
+    background: linear-gradient(145deg, rgba(42, 45, 72, 0.9) 0%, rgba(34, 37, 64, 0.9) 100%);
+    backdrop-filter: blur(12px);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 4px 12px rgba(255, 255, 255, 0.05);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.comment-body-textarea {
+    width: 100%;
+    font-size: 20px;
+    line-height: 1.6;
+    padding: 16px;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+
+.comment-like[disabled] {
+    color: #ff6b6b !important;
+    background: rgba(255, 107, 107, 0.1) !important;
+    cursor: not-allowed;
+}
+
+.comment-body-textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 12px rgba(74, 144, 226, 0.2);
+}
+
+.comment-body-textarea::placeholder {
+    color: #a8a8a8;
+    font-weight: 400;
+}
+
+/* 发光边框效果 */
+.ask-ai-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    padding: 2px;
+    background: linear-gradient(
+            135deg,
+            rgba(74, 144, 226, 0.6) 0%,
+            rgba(139, 108, 240, 0.6) 50%,
+            rgba(74, 144, 226, 0.6) 100%
+    );
+    /* 修复 -webkit-mask 语法：分开设置 image 和 origin */
+    -webkit-mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+    -webkit-mask-origin: content-box;
+    /* 同步修复标准 mask 属性 */
+    mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+    mask-origin: content-box;
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: borderGlow 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes borderGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* 标题样式调整 */
+.ask-ai-card .card-title {
+    color: #1d1d1d !important;
+    font-size: 22px !important;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: relative;
+    padding-left: 32px;
+}
+
+.ask-ai-card .card-title::before {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    filter: drop-shadow(0 2px 4px rgba(74, 144, 226, 0.4));
+}
+
+/* 新增悬停效果 */
+.ask-ai-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(74, 144, 226, 0.2),
+    inset 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+/* 响应式微调 */
+@media (max-width: 768px) {
+    .ask-ai-card {
+        border-radius: 12px !important;
+    }
+}
+
+.ask-ai-button {
+    margin-bottom: 16px;
+    background: #4a90e2;
+    transition: all 0.3s;
+}
+
+.ask-ai-button:hover {
+    background: #357abd !important;
+}
+
+.ai-response {
+    user-select: text !important; /* 允许文本选择 */
+    -webkit-user-select: text !important;
+    margin-top: 16px;
+    padding: 12px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* 移除Markdown渲染区域的点击拦截 */
+.markdown-viewer {
+    pointer-events: none; /* 移除该属性或设置为 auto */
+}
+
+.ai-response pre,
+.ai-response code {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+}
+
+.ai-response pre:hover::after {
+    content: "点击代码块可全选";
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 12px;
+    color: #666;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+.ask-ai-button {
+    width: 380px;
+    height: 48px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 24px !important;
+    background: linear-gradient(135deg, #4a90e2 0%, #8b6cf0 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+}
+
+.ask-ai-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+.loading-content {
+    padding: 24px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.ask-ai-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(74, 144, 226, 0.4);
+    background: linear-gradient(135deg, #5a9cf4 0%, #9b7cff 100%) !important;
+}
+
+.ask-ai-button:active:not(:disabled) {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 2px 8px rgba(74, 144, 226, 0.2);
+}
+
+.ask-ai-button:disabled {
+    background: linear-gradient(135deg, #cccccc 0%, #999999 100%) !important;
+    cursor: not-allowed;
+}
+
+.loading-hint {
+    margin-top: 12px;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.ant-spin-dot-item {
+    background-color: #4a90e2 !important;
+}
+
+
+/* 新增样式 */
+.spin-container {
+    min-height: 200px; /* 保持内容区域高度稳定 */
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+/* 调整加载提示样式 */
+.ant-spin-nested-loading .ant-spin-text {
+    font-size: 16px;
+    color: #4a90e2 !important;
+    margin-top: 16px;
+}
+
+.loading-hint {
+    font-size: 14px;
+    color: #6c757d;
+    margin-top: 8px;
+}
+
+/* 新增样式 */
+.premium-hint {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px 0;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.hint-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, #4a90e2, #63b3ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 600;
+    font-size: 1.2em;
+    letter-spacing: 1px;
+}
+
+.animated-text {
+    color: #2c3e50;
+    position: relative;
+    padding-left: 24px;
+}
+
+.animated-text::before {
+    content: "✨";
+    position: absolute;
+    left: -8px;
+    top: -2px;
+    animation: sparkle 1.5s infinite;
+}
+
+.shine {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.3) 50%,
+            rgba(255, 255, 255, 0) 100%
+    );
+    animation: shine 2s infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes shine {
+    100% {
+        left: 200%;
+    }
+}
+
+.long-time-hint {
+    margin-top: 12px;
+    margin-left: 20px;
+    color: #ff6b6b;
+    font-size: 14px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    100% {
+        opacity: 0.8;
+    }
+}
+
+
+/* 复制按钮美化 */
+.copy-button {
+    background: linear-gradient(135deg, #4a90e2 0%, #8b6cf0 100%) !important;
+    border: none !important;
+    color: white !important;
+    border-radius: 24px !important;
+    padding: 8px 24px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.copy-button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translate(-50%, -50%) rotate(45deg);
+    transition: all 0.5s;
+}
+
+.copy-button:hover::after {
+    width: 0;
+    height: 0;
+}
+
+.copy-button:hover {
+    box-shadow: 0 4px 15px rgba(74, 144, 226, 0.4);
+    transform: translateY(-2px);
+}
+
+.copy-button .anticon {
+    transition: transform 0.3s;
+}
+
+.copy-button:hover .anticon {
+    transform: translateX(3px);
+}
+
+/* 回答模块样式 */
+.comment-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.comment-sort {
+    display: flex;
+    gap: 8px;
+}
+
+/* 回答输入框美化 */
+.comment-input textarea {
+    font-size: 16px;
+    padding: 12px;
+    border: 2px solid #e8e8e8 !important;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.comment-input textarea:focus {
+    border-color: #4a90e2 !important;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.2);
+}
+
+/* 发布按钮复用复制按钮样式 */
+.comment-input .ant-btn-primary {
+    @extend .copy-button;
+    width: auto;
+    padding: 8px 32px;
+    margin-top: 12px;
+}
+
+.comment-item {
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: white;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 删除按钮美化 */
+.comment-item .ant-btn-text {
+    color: #999;
+    transition: all 0.3s;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.comment-item .ant-btn-text:hover {
+    color: #ff4d4f !important;
+    background: rgba(255, 77, 79, 0.1);
+}
+
+/* 用户信息增强 */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.user-info .avatar {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.user-info .avatar:hover {
+    transform: scale(1.1);
+}
+
+.comment-item-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.username {
+    font-weight: 600;
+    background: linear-gradient(45deg, #4a90e2, #8b6cf0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* 回答内容区域 */
+.comment-content {
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s;
+}
+
+.comment-content:hover {
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+}
+
+/* 分页按钮复用样式 */
+.comment-pagination .ant-btn {
+    @extend .copy-button;
+    background: linear-gradient(135deg, #f0f2f5 0%, #e8e8e8 100%) !important;
+    color: #666 !important;
+}
+
+.comment-pagination .ant-btn[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.comment-item {
+    margin: 16px 0;
+    padding: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.user-info .avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info .username {
+    font-weight: 500;
+    color: #333;
+}
+
+.user-info .time {
+    color: #999;
+    font-size: 12px;
+}
+
+.comment-content {
+    line-height: 1.6;
+    color: #666;
+}
+
+.comment-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}

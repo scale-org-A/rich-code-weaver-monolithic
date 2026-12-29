@@ -1,0 +1,11 @@
+.md-viewer {
+    font-family: '楷体', serif;
+    background-color: #fff9fb;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* 确保所有子元素继承字体 */
+.md-viewer * {
+    font-family: inherit !important;
+}
